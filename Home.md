@@ -12,3 +12,4 @@ This project is licensed under the [[MIT license|License]].
 * [[Separate Aggregate Type Example]]
 * [[Separate Result Type Example]]
 * [[Continuation Example]]
+* [[Stored Procedure Example]]
